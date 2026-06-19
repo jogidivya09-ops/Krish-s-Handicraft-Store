@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    border-bottom:1px solid #ddd;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#ff00bf;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.btn{
+    background:#6c3df4;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    padding:60px;
+}
+
+.hero-image img{
+    width:500px;
+    height:300px;
+    object-fit:cover;
+}
+
+.hero-content{
+    width:400px;
+}
+
+.hero-content h1{
+    font-size:48px;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.hero-content p{
+    line-height:1.6;
+    margin-bottom:20px;
+    color:#555;
+}
+
+.hero-content button{
+    background:#6c3df4;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+/* Drive Section */
+
+.drive{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    padding:70px;
+    background:#f7f7fb;
+}
+
+.text{
+    width:400px;
+}
+
+.text h2{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.text p{
+    color:#555;
+    line-height:1.6;
+}
